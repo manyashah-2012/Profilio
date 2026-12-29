@@ -1,0 +1,6 @@
+{
+  "name": "Proflio",
+  "description": "Organize your projects, achievements, and certificates once to generate publication-quality portfolio and resume PDFs. Created by Manya Shah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
